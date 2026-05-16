@@ -47,3 +47,18 @@ Lancer Objection sur l’app :
 Exemple avec Uncrackable1 : 
 
 <img width="1602" height="842" alt="image" src="https://github.com/user-attachments/assets/fe1c75b5-888a-45a7-a5dc-6535f9473295" />
+
+Exemple avec DIVA : 
+
+<img width="1586" height="758" alt="image" src="https://github.com/user-attachments/assets/daa9f1de-3e58-49c7-bcdd-83ab822a56da" />
+
+Vérifie si le root est vraiment bypassé : 
+
+<img width="1053" height="254" alt="image" src="https://github.com/user-attachments/assets/c9037f55-6867-4237-9b42-621c27943ebc" />
+
+Vérifie les hooks root : 
+
+<img width="1534" height="842" alt="image" src="https://github.com/user-attachments/assets/e7e36afa-6d5f-4ebc-a899-a7594bd382f1" />
+
+
+<img width="299" height="610" alt="image" src="https://github.com/user-attachments/assets/963ad49a-b8cb-48c1-9a4d-d6bb52f284a3" />
